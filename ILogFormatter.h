@@ -1,0 +1,10 @@
+#pragma once
+#include <string>
+#include <memory>
+#include "LogEvent.h"
+
+class ILogFormatter {
+public:
+    virtual ~ILogFormatter() = default;
+    virtual std::string format(const LogEvent& event) const = 0;
+};
